@@ -1,0 +1,45 @@
+﻿<UserControl x:Class="QuizGame.QuestionPage"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             mc:Ignorable="d"
+             d:DesignHeight="450" d:DesignWidth="800">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock x:Name="lblQuestion" Grid.Row="0" Text="Выберите изображение города" 
+                   FontSize="16" FontWeight="Bold" HorizontalAlignment="Center" 
+                   VerticalAlignment="Center" Margin="10" TextAlignment="Center"/>
+
+        <Grid Grid.Row="1" Margin="10">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <Border x:Name="border1" Grid.Row="0" Grid.Column="0" Margin="5" BorderThickness="0">
+                <Image x:Name="image1" MouseDown="Image_MouseDown" Cursor="Hand"/>
+            </Border>
+
+            <Border x:Name="border2" Grid.Row="0" Grid.Column="1" Margin="5" BorderThickness="0">
+                <Image x:Name="image2" MouseDown="Image_MouseDown" Cursor="Hand"/>
+            </Border>
+
+            <Border x:Name="border3" Grid.Row="1" Grid.Column="0" Margin="5" BorderThickness="0">
+                <Image x:Name="image3" MouseDown="Image_MouseDown" Cursor="Hand"/>
+            </Border>
+
+            <Border x:Name="border4" Grid.Row="1" Grid.Column="1" Margin="5" BorderThickness="0">
+                <Image x:Name="image4" MouseDown="Image_MouseDown" Cursor="Hand"/>
+            </Border>
+        </Grid>
+    </Grid>
+</UserControl>
